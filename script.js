@@ -31,7 +31,7 @@ window.addEventListener('scroll', function () {
         }
     } 
 
-    // Background color (ده أهم جزء – لازم يكون برا الشرط اللي فوق)
+    
     if (scrollY >= 170) {
         main.style.background = 'linear-gradient(#376281, #10001f)';
     } else {
